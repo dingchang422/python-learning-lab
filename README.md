@@ -15,4 +15,6 @@
 
 ## 文件導覽
 
+跨課程沿用版型，請讀[介面設計規格](.stitch/DESIGN.md)。從乾淨下載開始，依[生成與驗收](docs/generation.md)製作並核對個人教材。
+
 從 [AI 工作入口](AGENTS.md) 開始。你可以自行編輯[能力地圖](docs/curriculum.md)、[教學與題型](docs/lesson-design.md)、[網站規格](docs/web-output.md)或[更新流程](docs/content-updates.md)，讓之後產生的課程符合自己的教學方式。
